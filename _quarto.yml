@@ -21,9 +21,8 @@ website:
       - href: about.qmd
         text: About
 
-author: "Isabella Chandler"
-
 format:
   html:
     theme: cosmo
+    css: styles.css
     toc: true

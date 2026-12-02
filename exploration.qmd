@@ -155,7 +155,7 @@ pwalk(species_choices, \(slug, species_filter, label) {
 ## Focus on a Shark Species
 
 ```{=html}
-<div style="margin: 1rem 0 1.5rem 0; padding: 1rem 1.25rem; background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px;">
+<div class="ocean-callout">
   <label for="species-select" style="font-weight: 600; margin-right: 0.75rem;">
     Select a Shark Species:
   </label>

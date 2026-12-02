@@ -1,6 +1,6 @@
 ---
 title: "Shark and Red Tide relationship"
-author: "Isabella Chandler"
+toc: false
 execute:
   echo: false
   message: false
