@@ -1,0 +1,188 @@
+/* =========================================================
+   Site-Wide Ocean & Coastal Shark Theme (matching Site Guide)
+   ========================================================= */
+
+/* 1. Soft ocean-to-sand page background and marine navy text */
+body {
+  background: linear-gradient(180deg, #eff8ff 0%, #f8fcff 65%, #fefce8 100%);
+  background-attachment: fixed;
+  color: #16324f;
+}
+
+/* Links styled in bright coastal blue */
+main.content a {
+  color: #0284c7;
+  font-weight: 600;
+  text-decoration-color: #7dd3fc;
+  text-underline-offset: 3px;
+}
+
+main.content a:hover {
+  color: #0369a1;
+  text-decoration-color: #0284c7;
+}
+
+/* 2. Ocean gradient navigation bar with pill-shaped tabs */
+#quarto-header .navbar {
+  background: linear-gradient(135deg, #0c4a6e 0%, #0369a1 55%, #0284c7 100%) !important;
+  border-bottom: 3px solid #7dd3fc;
+  box-shadow: 0 6px 20px rgba(12, 74, 110, 0.16);
+  padding-top: 0.65rem;
+  padding-bottom: 0.65rem;
+}
+
+.navbar-brand .navbar-title {
+  font-weight: 800;
+  letter-spacing: 0.2px;
+  color: #ffffff !important;
+}
+
+.navbar-nav .nav-link {
+  border-radius: 999px;
+  padding: 0.38rem 0.95rem !important;
+  margin: 0 0.15rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.9) !important;
+  transition: background 0.18s ease, transform 0.18s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff !important;
+  transform: translateY(-1px);
+}
+
+.navbar-nav .nav-link.active {
+  background: #e0f2fe !important;
+  color: #0c4a6e !important;
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(12, 74, 110, 0.18);
+}
+
+/* 3. Ocean Hero banner for page titles (matches .ocean-hero in Site Guide) */
+body:not(:has(.shark-guide-wrap)) #title-block-header {
+  background: linear-gradient(145deg, #d8f3fc 0%, #bae6fd 50%, #93c5fd 100%);
+  border: 2px solid #7dd3fc;
+  border-radius: 22px;
+  padding: 1.75rem 2rem;
+  margin-bottom: 1.8rem;
+  box-shadow: 0 10px 26px rgba(29, 112, 184, 0.12);
+}
+
+#title-block-header h1.title {
+  color: #0c4a6e;
+  font-weight: 800;
+  margin-bottom: 0.2rem;
+}
+
+/* Pill badge for author metadata when present */
+#title-block-header .quarto-title-meta {
+  margin-top: 0.65rem;
+}
+
+#title-block-header .quarto-title-meta > div {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid #bae6fd;
+  border-radius: 999px;
+  padding: 0.25rem 0.9rem;
+}
+
+#title-block-header .quarto-title-meta-heading {
+  display: none;
+}
+
+#title-block-header .quarto-title-meta-contents p {
+  margin: 0;
+  color: #0369a1;
+  font-weight: 700;
+  font-size: 0.88rem;
+}
+
+/* 4. Section headings in deep ocean blue */
+main.content h2 {
+  color: #0c4a6e;
+  font-weight: 800;
+  border-bottom: 2px dashed #7dd3fc;
+  padding-bottom: 0.45rem;
+  margin-top: 2rem;
+}
+
+main.content h3 {
+  color: #075985;
+  font-weight: 700;
+  margin-top: 1.5rem;
+}
+
+/* 5. Rounded ocean cards for figures, charts, and maps */
+.cell-output-display img,
+#species-display img {
+  background: #ffffff;
+  border: 2px solid #e0f2fe;
+  border-radius: 18px;
+  padding: 0.75rem;
+  box-shadow: 0 8px 20px rgba(12, 74, 110, 0.08);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cell-output-display img:hover,
+#species-display img:hover {
+  border-color: #7dd3fc;
+  box-shadow: 0 12px 26px rgba(2, 132, 199, 0.14);
+}
+
+/* 6. Ocean-styled data tables */
+main.content table.table {
+  background: #ffffff;
+  border: 2px solid #e0f2fe;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(12, 74, 110, 0.06);
+}
+
+main.content table.table thead th {
+  background: #e0f2fe;
+  color: #0c4a6e;
+  font-weight: 700;
+  border-bottom: 2px solid #7dd3fc;
+}
+
+main.content table.table tbody tr:hover {
+  background-color: #f0f9ff;
+}
+
+/* 7. Floating sidebar Table of Contents card */
+#quarto-margin-sidebar #TOC {
+  background: rgba(255, 255, 255, 0.9);
+  border: 2px solid #e0f2fe;
+  border-radius: 16px;
+  padding: 1rem 1.15rem;
+  box-shadow: 0 6px 16px rgba(12, 74, 110, 0.06);
+}
+
+#TOC #toc-title {
+  color: #0c4a6e;
+  font-weight: 800;
+}
+
+/* 8. Species dropdown & info callout boxes */
+.ocean-callout {
+  background: #f0f9ff;
+  border: 2px dashed #7dd3fc;
+  border-radius: 18px;
+  padding: 1.25rem 1.5rem;
+  margin: 1.1rem 0 1.6rem 0;
+}
+
+.form-select {
+  border: 2px solid #7dd3fc;
+  border-radius: 999px;
+  color: #0c4a6e;
+  font-weight: 600;
+  padding-left: 1rem;
+}
+
+.form-select:focus {
+  border-color: #0284c7;
+  box-shadow: 0 0 0 0.2rem rgba(56, 189, 248, 0.25);
+}
